@@ -2,3 +2,4 @@ streamlit
 PyMuPDF
 reportlab
 pypdf
+cryptography
